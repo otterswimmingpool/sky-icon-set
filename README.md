@@ -1,2 +1,7 @@
 # sky-icon-set
-An icon set from Geometry Dash for my friend!
+This repository contains my 3D icon assembly designed using Onshape.
+
+Icons/ - Individual icon files.
+Screenshots/ - Images showing the completed assembly.
+
+
