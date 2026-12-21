@@ -1,15 +1,14 @@
 This repository contains my 3D icon assembly designed using Onshape.
 
 Files
+- Icons/ - Individual icon files.
 
-Icons/ - Individual icon files.
-
-Screenshots/ - Images showing the completed assembly.
+- Screenshots/ - Images showing the completed assembly.
 
 Software Used
 
-Onshape
+- Onshape
 
 Description
 
-I designed and assembled a collection of 3D icons using Onshape. The complete assembly is exported as a 3MF file so it can be viewed and used in compatible 3D modeling and slicing software.
+- I designed and assembled a collection of 3D icons using Onshape. The complete assembly is exported as a 3MF file so it can be viewed and used in compatible 3D modeling and slicing software.
